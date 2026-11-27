@@ -13,7 +13,8 @@ backend/venv/
 !.env.example
 backend/.env
 backend/.env.*
-
+# Permitir publicar el archivo de ejemplo
+!backend/.env.example
 # Bases de datos locales
 *.sqlite3
 
@@ -24,3 +25,4 @@ media/
 # IDE
 .vscode/
 .idea/
+
